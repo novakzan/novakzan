@@ -1,4 +1,4 @@
-<img src="./profile/desk.svg" alt="One desk, half in sunlight and half at night: a Windows PC running Playwright tests by day, a MacBook Pro with an iPhone and an Android phone by night" width="100%" />
+<img src="./profile/desk.svg" alt="One desk, half in sunlight and half at night: a MacBook Pro running Playwright tests by day, a Windows PC with an iPhone and an Android phone by night" width="100%" />
 
 # Hi, I'm novakzan 👋
 
@@ -10,12 +10,18 @@ By day I build test automation at CyberGrid. By night I build a mobile app for i
   <tr>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/playwright/playwright-original.svg" alt="" width="44" height="44" /><br />Playwright</td>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postman/postman-original.svg" alt="" width="44" height="44" /><br />Postman</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/swagger/swagger-original.svg" alt="" width="44" height="44" /><br />Swagger</td>
     <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/copilot-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/github-copilot.svg" alt="" width="44" height="44" /></picture><br />GitHub Copilot</td>
-    <td align="center" width="180"><img src="./profile/keycloak.svg" alt="" width="44" height="44" /><br />Keycloak</td>
   </tr>
   <tr>
+    <td align="center" width="180"><img src="./profile/keycloak.svg" alt="" width="44" height="44" /><br />Keycloak</td>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/grafana/grafana-original.svg" alt="" width="44" height="44" /><br />Grafana</td>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/dbeaver/dbeaver-original.svg" alt="" width="44" height="44" /><br />DBeaver</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/rabbitmq/rabbitmq-original.svg" alt="" width="44" height="44" /><br />RabbitMQ</td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jira/jira-original.svg" alt="" width="44" height="44" /><br />Jira</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/confluence/confluence-original.svg" alt="" width="44" height="44" /><br />Confluence</td>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/slack/slack-original.svg" alt="" width="44" height="44" /><br />Slack</td>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/microsoft-teams.svg" alt="" width="44" height="44" /><br />Microsoft Teams</td>
   </tr>
@@ -44,8 +50,14 @@ By day I build test automation at CyberGrid. By night I build a mobile app for i
   <tr>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" alt="" width="44" height="44" /><br />TypeScript</td>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" alt="" width="44" height="44" /><br />PostgreSQL</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" alt="" width="44" height="44" /><br />Git</td>
     <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/github-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/github-icon.svg" alt="" width="44" height="44" /></picture><br />GitHub</td>
+  </tr>
+  <tr>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/githubactions/githubactions-original.svg" alt="" width="44" height="44" /><br />GitHub Actions</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" alt="" width="44" height="44" /><br />VS Code</td>
+    <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/zsh-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/zsh/zsh-original.svg" alt="" width="44" height="44" /></picture><br />Zsh</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/powershell/powershell-original.svg" alt="" width="44" height="44" /><br />PowerShell</td>
   </tr>
 </table>
 
@@ -53,31 +65,12 @@ By day I build test automation at CyberGrid. By night I build a mobile app for i
 
 <table>
   <tr>
-    <td align="center" width="144"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="" width="44" height="44" /></picture><br />Cypress</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/swagger/swagger-original.svg" alt="" width="44" height="44" /><br />Swagger</td>
-    <td align="center" width="144"><img src="./profile/soapui.png" alt="" width="44" height="44" /><br />SoapUI</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="" width="44" height="44" /><br />GitLab</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="" width="44" height="44" /><br />Docker</td>
-  </tr>
-  <tr>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/argocd/argocd-original.svg" alt="" width="44" height="44" /><br />Argo CD</td>
-    <td align="center" width="144"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="" width="44" height="44" /></picture><br />Nx</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/powershell/powershell-original.svg" alt="" width="44" height="44" /><br />PowerShell</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="44" height="44" /><br />SQL Server</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/rabbitmq/rabbitmq-original.svg" alt="" width="44" height="44" /><br />RabbitMQ</td>
-  </tr>
-  <tr>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" alt="" width="44" height="44" /><br />Git</td>
-    <td align="center" width="144"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/sourcetree-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sourcetree/sourcetree-original.svg" alt="" width="44" height="44" /></picture><br />Sourcetree</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" alt="" width="44" height="44" /><br />VS Code</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jira/jira-original.svg" alt="" width="44" height="44" /><br />Jira</td>
-    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/confluence/confluence-original.svg" alt="" width="44" height="44" /><br />Confluence</td>
+    <td align="center" width="120"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="" width="44" height="44" /></picture><br />Cypress</td>
+    <td align="center" width="120"><img src="./profile/soapui.png" alt="" width="44" height="44" /><br />SoapUI</td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="" width="44" height="44" /><br />GitLab</td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="" width="44" height="44" /><br />Docker</td>
+    <td align="center" width="120"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="" width="44" height="44" /></picture><br />Nx</td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="44" height="44" /><br />SQL Server</td>
+    <td align="center" width="120"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/sourcetree-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sourcetree/sourcetree-original.svg" alt="" width="44" height="44" /></picture><br />Sourcetree</td>
   </tr>
 </table>
-
-### On GitHub
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake-light.svg" alt="A snake eating my contribution graph" width="100%" />
-</picture>
