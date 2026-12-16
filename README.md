@@ -31,18 +31,16 @@ test.describe('novakzan', () => {
 
 <table>
   <tr>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/playwright/playwright-original.svg" alt="" width="44" height="44" /><br />Playwright</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" alt="" width="44" height="44" /><br />TypeScript</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postman/postman-original.svg" alt="" width="44" height="44" /><br />Postman</td>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/copilot-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/github-copilot.svg" alt="" width="44" height="44" /></picture><br />GitHub Copilot</td>
-    <td align="center" width="150"><img src="./profile/keycloak.svg" alt="" width="44" height="44" /><br />Keycloak</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/playwright/playwright-original.svg" alt="" width="44" height="44" /><br />Playwright</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postman/postman-original.svg" alt="" width="44" height="44" /><br />Postman</td>
+    <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/copilot-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/github-copilot.svg" alt="" width="44" height="44" /></picture><br />GitHub Copilot</td>
+    <td align="center" width="180"><img src="./profile/keycloak.svg" alt="" width="44" height="44" /><br />Keycloak</td>
   </tr>
   <tr>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" alt="" width="44" height="44" /><br />PostgreSQL</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/dbeaver/dbeaver-original.svg" alt="" width="44" height="44" /><br />DBeaver</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/grafana/grafana-original.svg" alt="" width="44" height="44" /><br />Grafana</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/slack/slack-original.svg" alt="" width="44" height="44" /><br />Slack</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/microsoft-teams.svg" alt="" width="44" height="44" /><br />Microsoft Teams</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/grafana/grafana-original.svg" alt="" width="44" height="44" /><br />Grafana</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/dbeaver/dbeaver-original.svg" alt="" width="44" height="44" /><br />DBeaver</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/slack/slack-original.svg" alt="" width="44" height="44" /><br />Slack</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/microsoft-teams.svg" alt="" width="44" height="44" /><br />Microsoft Teams</td>
   </tr>
 </table>
 
@@ -50,18 +48,27 @@ test.describe('novakzan', () => {
 
 <table>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/apple-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/apple.svg" alt="" width="44" height="44" /></picture><br />iOS</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/android/android-original.svg" alt="" width="44" height="44" /><br />Android</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" alt="" width="44" height="44" /><br />React Native</td>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/expo-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/expo-icon.svg" alt="" width="44" height="44" /></picture><br />Expo</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" alt="" width="44" height="44" /><br />TypeScript</td>
+    <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/apple-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/apple.svg" alt="" width="44" height="44" /></picture><br />iOS</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/android/android-original.svg" alt="" width="44" height="44" /><br />Android</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" alt="" width="44" height="44" /><br />React Native</td>
+    <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/expo-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/expo-icon.svg" alt="" width="44" height="44" /></picture><br />Expo</td>
   </tr>
   <tr>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/supabase/supabase-original.svg" alt="" width="44" height="44" /><br />Supabase</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/jest.svg" alt="" width="44" height="44" /><br />Jest</td>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/maestro-dark.svg" /><img src="./profile/maestro.svg" alt="" width="44" height="44" /></picture><br />Maestro</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/githubactions/githubactions-original.svg" alt="" width="44" height="44" /><br />GitHub Actions</td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/claude/claude-original.svg" alt="" width="44" height="44" /><br />Claude Code</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/supabase/supabase-original.svg" alt="" width="44" height="44" /><br />Supabase</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/jest.svg" alt="" width="44" height="44" /><br />Jest</td>
+    <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/maestro-dark.svg" /><img src="./profile/maestro.svg" alt="" width="44" height="44" /></picture><br />Maestro</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/claude/claude-original.svg" alt="" width="44" height="44" /><br />Claude Code</td>
+  </tr>
+</table>
+
+### 🌗 Day and night
+
+<table>
+  <tr>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" alt="" width="44" height="44" /><br />TypeScript</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" alt="" width="44" height="44" /><br />PostgreSQL</td>
+    <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/github-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/github-icon.svg" alt="" width="44" height="44" /></picture><br />GitHub</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/githubactions/githubactions-original.svg" alt="" width="44" height="44" /><br />GitHub Actions</td>
   </tr>
 </table>
 
