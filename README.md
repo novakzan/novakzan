@@ -38,9 +38,15 @@ By day I build test automation at CyberGrid. By night I build a mobile app for i
   </tr>
   <tr>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/supabase/supabase-original.svg" alt="" width="44" height="44" /><br />Supabase</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="" width="44" height="44" /><br />Docker</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/androidstudio/androidstudio-original.svg" alt="" width="44" height="44" /><br />Android Studio</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/claude/claude-original.svg" alt="" width="44" height="44" /><br />Claude Code</td>
+  </tr>
+  <tr>
     <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/jest.svg" alt="" width="44" height="44" /><br />Jest</td>
     <td align="center" width="180"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/maestro-dark.svg" /><img src="./profile/maestro.svg" alt="" width="44" height="44" /></picture><br />Maestro</td>
-    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/claude/claude-original.svg" alt="" width="44" height="44" /><br />Claude Code</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nodejs/nodejs-original.svg" alt="" width="44" height="44" /><br />Node.js</td>
+    <td align="center" width="180"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/pnpm/pnpm-original.svg" alt="" width="44" height="44" /><br />pnpm</td>
   </tr>
 </table>
 
@@ -65,12 +71,11 @@ By day I build test automation at CyberGrid. By night I build a mobile app for i
 
 <table>
   <tr>
-    <td align="center" width="120"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="" width="44" height="44" /></picture><br />Cypress</td>
-    <td align="center" width="120"><img src="./profile/soapui.png" alt="" width="44" height="44" /><br />SoapUI</td>
-    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="" width="44" height="44" /><br />GitLab</td>
-    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="" width="44" height="44" /><br />Docker</td>
-    <td align="center" width="120"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="" width="44" height="44" /></picture><br />Nx</td>
-    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="44" height="44" /><br />SQL Server</td>
-    <td align="center" width="120"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/sourcetree-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sourcetree/sourcetree-original.svg" alt="" width="44" height="44" /></picture><br />Sourcetree</td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="" width="44" height="44" /></picture><br />Cypress</td>
+    <td align="center" width="140"><img src="./profile/soapui.png" alt="" width="44" height="44" /><br />SoapUI</td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="" width="44" height="44" /><br />GitLab</td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="" width="44" height="44" /></picture><br />Nx</td>
+    <td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="44" height="44" /><br />SQL Server</td>
+    <td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/sourcetree-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sourcetree/sourcetree-original.svg" alt="" width="44" height="44" /></picture><br />Sourcetree</td>
   </tr>
 </table>
