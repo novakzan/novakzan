@@ -1,31 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-night.svg" />
-  <img src="./profile/banner-day.svg" alt="QA engineer by day, app developer by night" width="100%" />
-</picture>
+<img src="./profile/desk.svg" alt="One desk, half in sunlight and half at night: a Windows PC running Playwright tests by day, a MacBook Pro with an iPhone and an Android phone by night" width="100%" />
 
 # Hi, I'm novakzan 👋
 
 By day I build test automation at CyberGrid. By night I build a mobile app for iOS and Android.
-
-**Focus for 2026:** end-to-end tests that are fast, stable and easy to read.
-
-```ts
-import { test, expect } from './life';
-
-test.describe('novakzan', () => {
-  test('by day', async ({ cyberGrid }) => {
-    await cyberGrid.runTests({ with: ['Playwright', 'TypeScript'] });
-    await expect(bugs).toBeCaught({ before: 'customers' });
-  });
-
-  test('by night', async ({ desk }) => {
-    const app = await desk.build('a mobile app');
-    await expect(app).toRunOn(['iOS', 'Android']);
-  });
-
-  test.fixme('tell people what the app does', async () => {}); // still a secret 🤫
-});
-```
 
 ### ☀️ By day
 
@@ -72,49 +49,31 @@ test.describe('novakzan', () => {
   </tr>
 </table>
 
-<details>
-<summary><b>Also in my toolbox</b></summary>
-<br />
+### 🧰 Also in my toolbox
 
 <table>
   <tr>
-    <td><b>Testing</b></td>
-    <td>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="32" height="32" /></picture>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" width="32" height="32" />
-      <img src="./profile/soapui.png" alt="SoapUI" title="SoapUI" width="32" height="32" />
-    </td>
+    <td align="center" width="144"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="" width="44" height="44" /></picture><br />Cypress</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/swagger/swagger-original.svg" alt="" width="44" height="44" /><br />Swagger</td>
+    <td align="center" width="144"><img src="./profile/soapui.png" alt="" width="44" height="44" /><br />SoapUI</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="" width="44" height="44" /><br />GitLab</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="" width="44" height="44" /><br />Docker</td>
   </tr>
   <tr>
-    <td><b>CI and environments</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="GitLab CI/CD" title="GitLab CI/CD" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="32" height="32" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="Nx" title="Nx" width="32" height="32" /></picture>
-    </td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/argocd/argocd-original.svg" alt="" width="44" height="44" /><br />Argo CD</td>
+    <td align="center" width="144"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="" width="44" height="44" /></picture><br />Nx</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/powershell/powershell-original.svg" alt="" width="44" height="44" /><br />PowerShell</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="44" height="44" /><br />SQL Server</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/rabbitmq/rabbitmq-original.svg" alt="" width="44" height="44" /><br />RabbitMQ</td>
   </tr>
   <tr>
-    <td><b>Data and messaging</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" title="RabbitMQ" width="32" height="32" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Workflow</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sourcetree/sourcetree-original.svg" alt="Sourcetree" title="Sourcetree" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/confluence/confluence-original.svg" alt="Confluence" title="Confluence" width="32" height="32" />
-    </td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" alt="" width="44" height="44" /><br />Git</td>
+    <td align="center" width="144"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/sourcetree-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/sourcetree/sourcetree-original.svg" alt="" width="44" height="44" /></picture><br />Sourcetree</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" alt="" width="44" height="44" /><br />VS Code</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jira/jira-original.svg" alt="" width="44" height="44" /><br />Jira</td>
+    <td align="center" width="144"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/confluence/confluence-original.svg" alt="" width="44" height="44" /><br />Confluence</td>
   </tr>
 </table>
-
-</details>
 
 ### On GitHub
 
