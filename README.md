@@ -1,10 +1,31 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/banner-night.svg" />
+  <img src="./profile/banner-day.svg" alt="QA engineer by day, app developer by night" width="100%" />
+</picture>
+
 # Hi, I'm novakzan 👋
 
-**QA engineer by day, app developer by night.**
-
-By day I build test automation with Playwright and TypeScript at CyberGrid. By night I'm building a mobile app for iOS and Android. What it does is still a secret 🤫
+By day I build test automation at CyberGrid. By night I build a mobile app for iOS and Android.
 
 **Focus for 2026:** end-to-end tests that are fast, stable and easy to read.
+
+```ts
+import { test, expect } from './life';
+
+test.describe('novakzan', () => {
+  test('by day', async ({ cyberGrid }) => {
+    await cyberGrid.runTests({ with: ['Playwright', 'TypeScript'] });
+    await expect(bugs).toBeCaught({ before: 'customers' });
+  });
+
+  test('by night', async ({ desk }) => {
+    const app = await desk.build('a mobile app');
+    await expect(app).toRunOn(['iOS', 'Android']);
+  });
+
+  test.fixme('tell people what the app does', async () => {}); // still a secret 🤫
+});
+```
 
 ### ☀️ By day
 
@@ -44,7 +65,9 @@ By day I build test automation with Playwright and TypeScript at CyberGrid. By n
   </tr>
 </table>
 
-### Also in my toolbox
+<details>
+<summary><b>Also in my toolbox</b></summary>
+<br />
 
 <table>
   <tr>
@@ -83,6 +106,8 @@ By day I build test automation with Playwright and TypeScript at CyberGrid. By n
     </td>
   </tr>
 </table>
+
+</details>
 
 ### On GitHub
 
