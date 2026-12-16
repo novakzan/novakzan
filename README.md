@@ -48,7 +48,8 @@ By day I build test automation with Playwright and TypeScript at CyberGrid. By n
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="32" height="32" /></picture>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" width="32" height="32" />
-      Maestro, SoapUI
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/maestro-dark.svg" /><img src="./profile/maestro.svg" alt="Maestro" title="Maestro" width="32" height="32" /></picture>
+      <img src="./profile/soapui.png" alt="SoapUI" title="SoapUI" width="32" height="32" />
     </td>
   </tr>
   <tr>
@@ -59,7 +60,7 @@ By day I build test automation with Playwright and TypeScript at CyberGrid. By n
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="32" height="32" />
-      Nx
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/nx-dark.svg" /><img src="./profile/nx.svg" alt="Nx" title="Nx" width="32" height="32" /></picture>
     </td>
   </tr>
   <tr>
