@@ -1,4 +1,4 @@
-<img src="./profile/desk.svg" alt="One desk, half in sunlight and half at night: a MacBook Pro running Playwright tests by day, a Windows PC with two monitors, an iPhone and an Android phone by night" width="100%" />
+<img src="./profile/desk.svg" alt="My desk, half in sunlight and half at night: by day a closed silver MacBook Pro runs tests on two monitors, by night a Windows PC on two more builds an app for iPhone and Android" width="100%" />
 
 # Hi, I'm novakzan 👋
 
