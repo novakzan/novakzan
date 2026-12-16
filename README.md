@@ -1,10 +1,12 @@
 # Hi, I'm novakzan 👋
 
-QA engineer at CyberGrid. I build test automation with Playwright and TypeScript.
+**QA engineer by day, app developer by night.**
+
+By day I build test automation with Playwright and TypeScript at CyberGrid. By night I'm building a mobile app for iOS and Android. What it does is still a secret 🤫
 
 **Focus for 2026:** end-to-end tests that are fast, stable and easy to read.
 
-### Every day at CyberGrid
+### ☀️ By day
 
 <table>
   <tr>
@@ -21,22 +23,39 @@ QA engineer at CyberGrid. I build test automation with Playwright and TypeScript
   </tr>
 </table>
 
+### 🌙 By night
+
+<table>
+  <tr>
+    <td align="center" width="130"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/apple-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/apple.svg" alt="" width="44" height="44" /></picture><br />iOS</td>
+    <td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/android/android-original.svg" alt="" width="44" height="44" /><br />Android</td>
+    <td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" alt="" width="44" height="44" /><br />React Native</td>
+    <td align="center" width="130"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/expo-dark.svg" /><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/expo-icon.svg" alt="" width="44" height="44" /></picture><br />Expo</td>
+  </tr>
+  <tr>
+    <td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" alt="" width="44" height="44" /><br />TypeScript</td>
+    <td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/supabase/supabase-original.svg" alt="" width="44" height="44" /><br />Supabase</td>
+    <td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/jest.svg" alt="" width="44" height="44" /><br />Jest</td>
+    <td align="center" width="130"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/claude/claude-original.svg" alt="" width="44" height="44" /><br />Claude Code</td>
+  </tr>
+</table>
+
 ### Also in my toolbox
 
 <table>
   <tr>
     <td><b>Testing</b></td>
     <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="32" height="32" />
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cypressio/cypressio-original.svg" alt="Cypress" title="Cypress" width="32" height="32" /></picture>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" width="32" height="32" />
-      SoapUI
+      Maestro, SoapUI
     </td>
   </tr>
   <tr>
     <td><b>CI and environments</b></td>
     <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/gitlab/gitlab-original.svg" alt="GitLab CI/CD" title="GitLab CI/CD" width="32" height="32" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" width="32" height="32" />
@@ -58,7 +77,6 @@ QA engineer at CyberGrid. I build test automation with Playwright and TypeScript
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jira/jira-original.svg" alt="Jira" title="Jira" width="32" height="32" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/confluence/confluence-original.svg" alt="Confluence" title="Confluence" width="32" height="32" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/claude/claude-original.svg" alt="Claude" title="Claude" width="32" height="32" />
     </td>
   </tr>
 </table>
