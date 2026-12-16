@@ -17,5 +17,3 @@ QA engineer. I build test automation with Playwright and TypeScript.
   <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
   <img src="./profile/snake-light.svg" alt="A snake eating my contribution graph" width="100%" />
 </picture>
-
-✉️ [zan.novak94@gmail.com](mailto:zan.novak94@gmail.com)
